@@ -125,7 +125,7 @@ assert(exist('out', 'var') == 1, 'Variable "out" not found: run or load the simu
 
 
 %% Settings
-bagFolder = "/home/federico/Desktop/Autonomous Vehicles/Ex 10 - Ass 5/Assignment 5/tb3_assignment5";
+bagFolder = "/home/federico/Desktop/Autonomous Vehicles/Ex 10 - tb3_assignment5";
 tStartRun = [];   % [s from bag start] start of the run saved in "out"; [] = first /cmd_vel
 
 % Nominal information on the spheres
